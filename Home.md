@@ -7,7 +7,7 @@ Ici vous trouverez des pages pour les utilisateurs mais aussi pour les développ
 
 ## Téléchargement et installation de Browthon-Reborn
 
-- Installation des dépendances
+- [Installation des dépendances](https://github.com/Browthon/Browthon-Reborn/wiki/Installation-des-d%C3%A9pendances)
 - Télécharger et installer la dernière version
 
 ***
