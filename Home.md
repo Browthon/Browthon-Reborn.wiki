@@ -24,3 +24,5 @@ Ici vous trouverez des pages pour les utilisateurs mais aussi pour les développ
 
 - Créer son plugin
 - Contribuer
+
+***
