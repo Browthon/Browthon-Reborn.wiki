@@ -14,7 +14,7 @@ Ici vous trouverez des pages pour les utilisateurs mais aussi pour les développ
 
 ## Utilisation de Browthon-Reborn
 
-- Raccourcis clavier
+- [Raccourcis clavier](https://github.com/Browthon/Browthon-Reborn/wiki/Raccourcis-clavier)
 - Raccourcis URL
 - Sessions
 
