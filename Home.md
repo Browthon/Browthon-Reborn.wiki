@@ -22,7 +22,7 @@ Ici vous trouverez des pages pour les utilisateurs mais aussi pour les développ
 
 ## Développer pour Browthon-Reborn
 
-- Créer son plugin
+- Créer son plugin (Pas encore implémenté)
 - Contribuer
 
 ***
