@@ -16,7 +16,7 @@ Ici vous trouverez des pages pour les utilisateurs mais aussi pour les développ
 
 - [Raccourcis clavier](https://github.com/Browthon/Browthon-Reborn/wiki/Raccourcis-clavier)
 - [Raccourcis URL](https://github.com/Browthon/Browthon-Reborn/wiki/Raccourcis-URL)
-- Sessions
+- [Sessions](https://github.com/Browthon/Browthon-Reborn/wiki/Sessions)
 
 ***
 
