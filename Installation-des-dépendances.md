@@ -5,7 +5,7 @@ Cependant, sur Windows, l'installation est assez périeuse.
 
 ## Linux / MacOS
 
-Chez ces OS, il suffit d'avoir Python 3. Puis, d'installer les bons paquets et/ou de faire `pip install PyQt5`.
+Chez ces OS, il suffit d'avoir Python 3. Puis, d'installer les bons paquets et/ou de faire `pip install -r requirements.txt` dans le dossier de Browthon.
 
 ## Windows
 
@@ -16,6 +16,6 @@ Pour cela, il suffit de chercher Python sur le menu démarrer et vous devrez voi
 
 Si ce n'est pas le cas, il faut télécharger la version 64bits trouvable sur [le site officiel](http://python.org). Exemple : [Python 3.7.1](https://www.python.org/downloads/release/python-371/)
 
-Une fois ça fait, vous pourrez faire `pip install PyQt5` et vous aurez la dépendance.
+Une fois ça fait, vous pourrez faire `pip install -r requirements.txt` dans le dossier de Browthon et vous aurez la dépendance.
 
 En fait, PyQt5 32bits n'inclut pas leur moteur web pour des raisons de compatibilité et pour installer PyQt5 64bits, il faut Python 64bits
