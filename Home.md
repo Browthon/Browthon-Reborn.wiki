@@ -23,7 +23,7 @@ Ici vous trouverez des pages pour les utilisateurs mais aussi pour les développ
 ## Développer pour Browthon-Reborn
 
 - Créer son plugin (Coming Soon)
-- Créer uun thème (Coming Soon)
+- Créer son thème (Coming Soon)
 - [Contribuer](https://github.com/Browthon/Browthon-Reborn/wiki/Contribuer)
 
 ***
